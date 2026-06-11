@@ -1,0 +1,30 @@
+.cajaPadre{
+    background-color: rgb(109, 132, 231);
+    height: 100vh;
+    display: grid;
+    grid-template-rows: 1fr 1fr  1fr;
+    grid-template-columns: 1fr 5fr 1fr;
+    grid-template-areas: "padre padre padre"
+                        "menu contenido avatar"
+                        "menu contenido avatar"
+                        "footer footer footer";
+}
+.padre{
+    background-color: bisque;
+    grid-area: padre;
+}
+.menu ul li a{
+    grid-area: menu;
+    text-decoration: none;
+    color: #1b2166;
+}
+.contenido{
+    grid-area: contenido;
+}
+.avatar{
+    grid-area: avatar;
+}
+.footer{
+    background-color: rgb(15, 57, 141);
+    grid-area: footer;
+}
